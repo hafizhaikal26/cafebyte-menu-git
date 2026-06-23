@@ -1,0 +1,6 @@
+CafeByte Menu
+
+Main menu:
+-Nasi lemak
+-Sandwich Tuna
+-Mee Goreng
